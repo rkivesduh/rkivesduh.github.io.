@@ -1,0 +1,27 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    border: 0%;
+    background-color: #0B0F1A;
+}
+
+
+div{
+   
+    background-color: #151A2E;
+    height: 39%;
+    width: 450px;
+}
+
+h1{
+    padding-top: 50px;
+    text-align: center;
+    color: aliceblue;
+}
+
+
+button{
+    padding-bottom: 15px;
+    color: purple;
+    background-color: #0B0F1A;
+}
